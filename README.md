@@ -31,7 +31,7 @@
 ## 👾 Next Project
 
 I am working on an AI project and will released it in December 2026:
-https://sealixai.netlify.app/
+https://sealix.netlify.app/
 
 ---
 
