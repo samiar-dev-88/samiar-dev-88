@@ -30,7 +30,7 @@
 <!-- SKILLS -->
 ## 👾 Next Project
 
-I am working on an AI project and will released it in December 2026:
+I am working on an AI project and it will be unveiled on December 10...
 https://sealix.netlify.app/
 
 ---
