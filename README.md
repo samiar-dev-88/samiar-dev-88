@@ -28,9 +28,9 @@
 ---
 
 <!-- SKILLS -->
-## 👾 Next Project
+## 👾 My Main Project
 
-I am working on an AI project and it will be unveiled on December 10...
+I am working on an AI project and its in Beta version now. Take a look:
 https://sealix.netlify.app/
 
 ---
