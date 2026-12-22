@@ -47,8 +47,7 @@
 <div align="center">
   <a href="https://sealix.netlify.app/">
     <img src="https://img.shields.io/badge/Sealix%20Website-F7C100?style=for-the-badge&logo=netlify&logoColor=000000&labelColor=F7C100&color=F7C100" />
-  </a>
-  <a href="https://github.com/samiar-dev-88/Sealix_AI">
+  </a><a href="https://github.com/samiar-dev-88/Sealix_AI">
     <img src="https://img.shields.io/badge/Github%20Page%20-181717?style=for-the-badge&logo=github&logoColor=000000&labelColor=CFCFCF&color=CFCFCF"" />
   </a>
 </div>
