@@ -26,7 +26,7 @@
 - <img src="https://skillicons.dev/icons?i=javascript" width="20"/>    JavaScript
 - <img src="https://skillicons.dev/icons?i=nodejs" width="20"/>    Node.js
 - <img src="https://skillicons.dev/icons?i=react" width="20"/>    React
-- <img src="https://skillicons.dev/icons?i=figma" width="20"/>    UI UX With Figma
+- <img src="https://skillicons.dev/icons?i=figma" width="20"/>    Figma
 - <img src="https://skillicons.dev/icons?i=git" width="20"/>     Git  
 
 ---
@@ -52,7 +52,7 @@
 
 <!-- ANIMATED TITLE -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=red&size=22&center=true&vCenter=true&width=600&lines=Python+Developer;Web+Designer;Programming+Instructor;Building+Real+Projects;Learning+Machine+Learning" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=red&size=22&center=true&vCenter=true&width=600&lines=Python+Developer;Web+Designer;Programming+Instructor;UI+UX+with+Figma;Machine+Learning" />
 </p>
 
 ---
