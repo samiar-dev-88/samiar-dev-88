@@ -35,24 +35,24 @@
 
 <!-- SKILLS -->
 ## 👾 My Main Project
-  <h2>Sealix AI</h2>
-  <h4>Your space to think, create, explore, and discover.</h4>
 
+  <h4>Sealix AI</h4>
+  <h4>Your space to think, create, explore, and discover.</h4>
   <p>
     An AI-powered platform designed to make interacting with AI
     simple, intuitive, and accessible.
   </p>
 
   <br/>
-
-  <a href="https://sealixai.netlify.app/">
-    <img src="https://img.shields.io/badge/Explore%20Sealix%20AI-000000?style=for-the-badge&logo=netlify&logoColor=white" />
+<div align="center">
+  <a href="https://sealix.netlify.app/">
+    <img src="https://img.shields.io/badge/Sealix%20Website-000000?style=for-the-badge&logo=website&logoColor=white" />
   </a>
 
   <a href="https://github.com/samiar-dev-88/Sealix_AI">
-    <img src="https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/Github%20Page%20-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-
+</div>
 ---
 
 <!-- SOCIAL MEDIA -->
