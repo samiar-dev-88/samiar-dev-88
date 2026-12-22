@@ -47,6 +47,7 @@
 [![Sealix Website](https://img.shields.io/badge/Sealix%20Website-F7C100?style=for-the-badge&logo=netlify&logoColor=000000)](https://sealix.netlify.app/)
 [![GitHub Page](https://img.shields.io/badge/GitHub%20Page-CFCFCF?style=for-the-badge&logo=github&logoColor=000000)](https://github.com/samiar-dev-88/Sealix_AI)
 </div>
+
 ---
 
 <!-- SOCIAL MEDIA -->
