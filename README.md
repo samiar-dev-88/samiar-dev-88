@@ -35,22 +35,15 @@
 
 <!-- SKILLS -->
 ## 👾 My Main Project
-
-<div align="center">
-
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000428,100:004e92&height=120&text=SEALIX%20AI&fontSize=42&fontColor=ffffff&fontAlignY=50" width="100%" />
-
-  <h3>Your space to think, create, explore, and discover.</h3>
+  <h2>Sealix AI</h2>
+  <h4>Your space to think, create, explore, and discover.</h4>
 
   <p>
     An AI-powered platform designed to make interacting with AI
     simple, intuitive, and accessible.
   </p>
 
-  <img src="https://img.shields.io/badge/Version-1.0.0%20Beta-yellow?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" />
-
-  <br/><br/>
+  <br/>
 
   <a href="https://sealixai.netlify.app/">
     <img src="https://img.shields.io/badge/Explore%20Sealix%20AI-000000?style=for-the-badge&logo=netlify&logoColor=white" />
@@ -59,8 +52,6 @@
   <a href="https://github.com/samiar-dev-88/Sealix_AI">
     <img src="https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-
-</div>
 
 ---
 
