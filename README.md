@@ -19,23 +19,15 @@
 <!-- SKILLS -->
 ## 🛠 Skills
 
-  <img src="https://skillicons.dev/icons?i=python" width="20"/>    Python
-  <br>
-  <img src="https://skillicons.dev/icons?i=pytorch" width="20"/>    Pytorch
-  <br>
-  <img src="https://skillicons.dev/icons?i=html" width="20"/>    HTML  
-  <br>
-  <img src="https://skillicons.dev/icons?i=css" width="20"/>    CSS
-  <br>
-  <img src="https://skillicons.dev/icons?i=javascript" width="20"/>    JavaScript
-  <br>
-  <img src="https://skillicons.dev/icons?i=nodejs" width="20"/>    Node.js
-  <br>
-  <img src="https://skillicons.dev/icons?i=react" width="20"/>    React
-  <br>
-  <img src="https://skillicons.dev/icons?i=figma" width="20"/>    Figma
-  <br>
-  <img src="https://skillicons.dev/icons?i=git" width="20"/>     Git  
+  - <img src="https://skillicons.dev/icons?i=python" width="20"/>    Python
+  - <img src="https://skillicons.dev/icons?i=pytorch" width="20"/>    Pytorch
+  - <img src="https://skillicons.dev/icons?i=html" width="20"/>    HTML  
+  - <img src="https://skillicons.dev/icons?i=css" width="20"/>    CSS
+  - <img src="https://skillicons.dev/icons?i=javascript" width="20"/>    JavaScript
+  - <img src="https://skillicons.dev/icons?i=nodejs" width="20"/>    Node.js
+  - <img src="https://skillicons.dev/icons?i=react" width="20"/>    React
+  - <img src="https://skillicons.dev/icons?i=figma" width="20"/>    Figma
+  - <img src="https://skillicons.dev/icons?i=git" width="20"/>     Git  
 
 ---
 
