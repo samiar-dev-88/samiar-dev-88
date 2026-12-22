@@ -26,6 +26,7 @@
 - <img src="https://skillicons.dev/icons?i=javascript" width="20"/>    JavaScript
 - <img src="https://skillicons.dev/icons?i=nodejs" width="20"/>    Node.js
 - <img src="https://skillicons.dev/icons?i=react" width="20"/>    React
+- <img src="https://skillicons.dev/icons?i=figma" width="20"/>    UI UX With Figma
 - <img src="https://skillicons.dev/icons?i=git" width="20"/>     Git  
 
 ---
