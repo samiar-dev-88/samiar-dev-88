@@ -16,6 +16,11 @@
 - Programming Instructor
 - Building Real Projects
 - Learning Machine Learning
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/samiar-dev-88/samiar-dev-88/output/github-snake.svg" />
+</p>
+
 ---
 
 <!-- SKILLS -->
