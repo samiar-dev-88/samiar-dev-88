@@ -11,6 +11,8 @@
 
 - Python Developer
 - Web Designer
+- Front-End Developer
+- UI/UX Designer
 - Programming Instructor
 - Building Real Projects
 - Learning Machine Learning
@@ -20,7 +22,7 @@
 ## 🛠 Skills
 
   - <img src="https://skillicons.dev/icons?i=python" width="20"/>    Python
-  - <img src="https://skillicons.dev/icons?i=pytorch" width="20"/>    Pytorch
+  - <img src="https://skillicons.dev/icons?i=pytorch" width="20"/>    PyTorch
   - <img src="https://skillicons.dev/icons?i=html" width="20"/>    HTML  
   - <img src="https://skillicons.dev/icons?i=css" width="20"/>    CSS
   - <img src="https://skillicons.dev/icons?i=javascript" width="20"/>    JavaScript
@@ -34,8 +36,31 @@
 <!-- SKILLS -->
 ## 👾 My Main Project
 
-- I'm working on an AI project and its in Beta version now.
-- Take a look: https://sealix.netlify.app/
+<div align="center">
+
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000428,100:004e92&height=120&text=SEALIX%20AI&fontSize=42&fontColor=ffffff&fontAlignY=50" width="100%" />
+
+  <h3>Your space to think, create, explore, and discover.</h3>
+
+  <p>
+    An AI-powered platform designed to make interacting with AI
+    simple, intuitive, and accessible.
+  </p>
+
+  <img src="https://img.shields.io/badge/Version-1.0.0%20Beta-yellow?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" />
+
+  <br/><br/>
+
+  <a href="https://sealixai.netlify.app/">
+    <img src="https://img.shields.io/badge/Explore%20Sealix%20AI-000000?style=for-the-badge&logo=netlify&logoColor=white" />
+  </a>
+
+  <a href="https://github.com/samiar-dev-88/Sealix_AI">
+    <img src="https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+
+</div>
 
 ---
 
