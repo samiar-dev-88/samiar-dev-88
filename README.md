@@ -14,7 +14,6 @@
 - Front-End Developer
 - UI/UX Designer
 - Programming Instructor
-- Building Real Projects
 - Learning Machine Learning
 
 
