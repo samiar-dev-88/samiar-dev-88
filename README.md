@@ -20,21 +20,21 @@
 ## 🛠 Skills
 
   <img src="https://skillicons.dev/icons?i=python" width="20"/>    Python
-  <hr>
+  <br>
   <img src="https://skillicons.dev/icons?i=pytorch" width="20"/>    Pytorch
-  <hr>
+  <br>
   <img src="https://skillicons.dev/icons?i=html" width="20"/>    HTML  
-  <hr>
+  <br>
   <img src="https://skillicons.dev/icons?i=css" width="20"/>    CSS
-  <hr>
+  <br>
   <img src="https://skillicons.dev/icons?i=javascript" width="20"/>    JavaScript
-  <hr>
+  <br>
   <img src="https://skillicons.dev/icons?i=nodejs" width="20"/>    Node.js
-  <hr>
+  <br>
   <img src="https://skillicons.dev/icons?i=react" width="20"/>    React
-  <hr>
+  <br>
   <img src="https://skillicons.dev/icons?i=figma" width="20"/>    Figma
-  <hr>
+  <br>
   <img src="https://skillicons.dev/icons?i=git" width="20"/>     Git  
 
 ---
