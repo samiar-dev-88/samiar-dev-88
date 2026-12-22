@@ -33,7 +33,7 @@
 
 ---
 
-<!-- SKILLS -->
+<!-- Sealix -->
 ## 👾 My Main Project
 
   <h4>Sealix AI</h4>
@@ -53,6 +53,7 @@
     <img src="https://img.shields.io/badge/Github%20Page%20-181717?style=for-the-badge&logo=github&logoColor=000000&labelColor=CFCFCF&color=CFCFCF"" />
   </a>
 </div>
+
 ---
 
 <!-- SOCIAL MEDIA -->
