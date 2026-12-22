@@ -51,7 +51,7 @@
 
 <!-- ANIMATED TITLE -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00C6FF&size=22&center=true&vCenter=true&width=600&lines=Python+Developer;Web+Designer;Backend+Learner;Teacher" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=red&size=22&center=true&vCenter=true&width=600&lines=Python+Developer;Web+Designer;Programming+Instructor;Building+Real+Projects;Learning+Machine+Learning" />
 </p>
 
 ---
