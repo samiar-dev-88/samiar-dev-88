@@ -11,20 +11,26 @@
 
 - Python Developer
 - Web Designer
-- Learning Backend & Databases
 - Programming Instructor
-- Building real projects
+- Building Real Projects
+- Learning Machine Learning
 ---
 
 <!-- SKILLS -->
 ## 🛠 Skills
 
-- <img src="https://skillicons.dev/icons?i=python" width="20"/>    Python  
+- <img src="https://skillicons.dev/icons?i=python" width="20"/>    Python
+- <img src="https://skillicons.dev/icons?i=pytorch" width="20"/>    Pytorch
+- 
 - <img src="https://skillicons.dev/icons?i=html" width="20"/>    HTML  
-- <img src="https://skillicons.dev/icons?i=css" width="20"/>    CSS  
+- <img src="https://skillicons.dev/icons?i=css" width="20"/>    CSS
+- 
 - <img src="https://skillicons.dev/icons?i=javascript" width="20"/>    JavaScript
+- - <img src="https://skillicons.dev/icons?i=nodejs" width="20"/>    Node.js
+- 
+- - <img src="https://skillicons.dev/icons?i=react" width="20"/>    React
 - <img src="https://skillicons.dev/icons?i=git" width="20"/>     Git  
-- <img src="https://skillicons.dev/icons?i=mysql" width="20"/>    MySQL (Learning...)
+
 ---
 
 <!-- SKILLS -->
